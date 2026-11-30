@@ -1,4 +1,4 @@
-
+import { Link } from "react-router-dom";
 import React from 'react'
 import "./Navbar.css"
 
@@ -19,8 +19,8 @@ export default function Navbar(){
             <div className="container-fluid">
 
         {/* {Logo } */}
-            <a href="/">
-            <img src="images/logo.png" alt="shopcart" className='shopKart-logo'/></a>
+            <Link to="/">
+            <img src="images/logo.png" alt="shopcart" className='shopKart-logo'/></Link>
 
             {/* All Categories Dropdown */}
 
@@ -29,21 +29,21 @@ export default function Navbar(){
       All Categories
   </button>
   <ul className="dropdown-menu">
-     <li><a className="dropdown-item" href="/products">Electronics</a></li>
-        <li><a className="dropdown-item" href="/products">Fashion</a></li>
-        <li><a className="dropdown-item" href="/products">Shoes</a></li>
-        <li><a className="dropdown-item" href="/products">Accessories</a></li>
+     <li><Link className="dropdown-item" to="/products">Electronics</Link></li>
+        <li><Link className="dropdown-item" to="/products">Fashion</Link></li>
+        <li><Link className="dropdown-item" to="/products">Shoes</Link></li>
+        <li><Link className="dropdown-item" to="/products">Accessories</Link></li>
   </ul>
 </div>
 
        {/* Navigation Links */}
 <div className="nav-links">
 
-    <a href="/">Home</a>
-    <a href="/products">Products</a>
-    <a href="/deals">Deals</a>
-    <a href="/about">About Us</a>
-    <a href="/contact">Contact</a>
+    <Link to="/">Home</Link>
+    <Link to="/products">Products</Link>
+    <Link to="/deals">Deals</Link>
+    <Link to="/about">About Us</Link>
+    <Link to="/contact">Contact</Link>
 
 </div>
 
@@ -59,15 +59,15 @@ export default function Navbar(){
 
 {/* Wishlist */}
 {/* Wishlist */}
-<a href="/wishlist" className="nav-icon">
+<Link to="/wishlist" className="nav-icon">
     <i className="bi bi-heart"></i>
-</a>
+</Link>
 
 {/* Cart */}
-<a href="/cart" className="nav-icon cart-icon">
+<Link to="/cart" className="nav-icon cart-icon">
     <i className="bi bi-cart3"></i>
     <span className="cart-count">3</span>
-</a>
+</Link>
 
 
 
